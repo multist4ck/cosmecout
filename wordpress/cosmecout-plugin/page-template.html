@@ -1,0 +1,67 @@
+<!--
+  Modèle HTML pour la page WordPress : /outils/calculateur-cout-revient-cosmetique/
+  Titre principal H1 recommandé dans WordPress :
+  Calculateur de coût de revient cosmétique et de marge
+-->
+
+<p>
+  <strong>CosméCoût</strong> permet aux fabricants cosmétiques de chiffrer un lot à partir de leur formule
+  et aux commerçants de chiffrer un achat à partir d’un devis fournisseur ou marque blanche. Les deux modes
+  partagent les mêmes indicateurs hors taxes (HT) pour comparer deux tailles de lot, deux fournisseurs ou
+  une fabrication interne face à un achat en marque blanche.
+</p>
+
+[cosmecout]
+
+<section aria-labelledby="def-cout-unitaire">
+  <h2 id="def-cout-unitaire">Définition du coût unitaire HT</h2>
+  <p>
+    En <strong>mode Fabricant</strong>, le coût total du lot additionne le coût des matières premières calculé
+    sur le poids brut, le coût des emballages imputés au lot (rebuts compris), la main-d’œuvre et les autres frais
+    du lot. Les pertes de production réduisent la masse nette conditionnable et donc le nombre d’unités vendables.
+    Le coût unitaire HT correspond au coût total du lot divisé par le nombre d’unités vendables.
+  </p>
+  <p>
+    En <strong>mode Commerçant</strong>, le coût total de la commande additionne le montant d’achat fournisseur
+    (quantité commandée × prix unitaire HT) ainsi que le transport, l’étiquetage et les autres frais de commande.
+    Le coût rendu unitaire HT correspond à ce total divisé par les unités vendables (quantité commandée moins les
+    unités non vendables).
+  </p>
+</section>
+
+<section aria-labelledby="formules-marge">
+  <h2 id="formules-marge">Formules de marge et de prix cible HT</h2>
+  <ul>
+    <li><strong>Commission par unité</strong> = Prix de vente HT × taux de commission</li>
+    <li><strong>Marge par unité HT</strong> = Prix de vente HT × (1 − taux de commission) − frais fixes par unité vendue − coût unitaire HT</li>
+    <li><strong>Taux de marge sur prix de vente HT</strong> = (Marge par unité ÷ Prix de vente HT) × 100</li>
+    <li><strong>Prix cible HT</strong> = (Coût unitaire HT + frais fixes par unité vendue) ÷ (1 − taux de commission − taux de marge cible), arrondi au centime supérieur si nécessaire.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="exemples-chiffres">
+  <h2 id="exemples-chiffres">Deux exemples chiffrés</h2>
+
+  <h3>Exemple 1 — Lot fabricant de 10 kg (pots de 100 g)</h3>
+  <p>
+    Pour un lot brut de 10 kg composé de deux ingrédients (5 % et 95 %) à 80 DH/kg, soit 800,00 DH de matières
+    premières, avec 5 % de pertes de production (9 500 g nets, soit 95 pots vendables de 100 g), 100 emballages
+    imputés à 2,00 DH (200,00 DH), 100,00 DH de main-d’œuvre et 40,00 DH d’autres frais : le coût total du lot
+    s’élève à <strong>1 140,00 DH HT</strong>, soit un coût unitaire de <strong>12,00 DH HT par pot</strong>.
+  </p>
+
+  <h3>Exemple 2 — Devis commerçant de 500 unités</h3>
+  <p>
+    Pour une commande de 500 unités achetées 20,00 DH HT l’unité avec 600,00 DH de transport et zéro rebut, le
+    coût total de la commande est de <strong>10 600,00 DH HT</strong>, soit <strong>21,20 DH HT par unité</strong>.
+    À un prix de vente de 40,00 DH HT avec 10 % de commission et 0 DH de frais fixes, la commission vaut 4,00 DH,
+    la marge unitaire atteint <strong>14,80 DH HT</strong> (taux de marge de <strong>37,00 %</strong>). Pour viser
+    une marge de 40 % avec 10 % de commission, le prix cible HT ressort à <strong>42,40 DH HT</strong>.
+  </p>
+</section>
+
+<p>
+  <a href="URL_DEPOT_GITHUB_A_REMPLACER" rel="noopener noreferrer">
+    Consulter le code source de CosméCoût sur GitHub
+  </a>
+</p>

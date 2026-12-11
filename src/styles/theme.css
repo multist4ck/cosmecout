@@ -1,0 +1,48 @@
+/*
+ * Tokens de marque CosmeSolutions / CosméCoût.
+ * La référence en ligne cosmesolutions.ai.studio n'étant pas accessible depuis
+ * l'environnement de build, toutes les couleurs, bordures, rayons et polices
+ * sont centralisés ici et portés sur `.cosmecout-root` afin de faciliter
+ * l'ajustement exact et l'intégration dans un shortcode WordPress sans fuite CSS.
+ */
+.cosmecout-root {
+  --cs-bg: #F7F8F7;
+  --cs-surface: #FFFFFF;
+  --cs-surface-subtle: #F1F4F2;
+  --cs-border: #DCE2DF;
+  --cs-border-strong: #C1CCC7;
+
+  --cs-ink: #0F1714;
+  --cs-ink-secondary: #33413B;
+  --cs-ink-muted: #475550;
+
+  --cs-brand: #0F5C4D;
+  --cs-brand-hover: #0B473B;
+  --cs-brand-soft: #E9F3F0;
+
+  --cs-positive: #15803D;
+  --cs-positive-bg: #F0FDF4;
+  --cs-warning: #B45309;
+  --cs-warning-bg: #FFFBEB;
+  --cs-danger: #B91C1C;
+  --cs-danger-bg: #FEF2F2;
+
+  --cs-radius-sm: 6px;
+  --cs-radius-md: 10px;
+  --cs-radius-lg: 14px;
+
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  color: var(--cs-ink);
+  background-color: var(--cs-bg);
+}
+
+.cosmecout-root h1,
+.cosmecout-root h2,
+.cosmecout-root .cs-heading {
+  font-family: "Bricolage Grotesque", system-ui, sans-serif;
+}
+
+.cosmecout-root .cs-num {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
