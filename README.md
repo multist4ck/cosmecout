@@ -20,7 +20,6 @@ CosméCoût permet à un **fabricant** de chiffrer un lot à partir de sa formul
 - [Cas de recette vérifiés](#cas-de-recette-vérifiés)
 - [Architecture du dépôt](#architecture-du-dépôt)
 - [Intégration WordPress (`[cosmecout]`)](#intégration-wordpress-cosmecout)
-- [Charte visuelle CosmeSolutions](#charte-visuelle-cosmesolutions)
 - [Publication, données privées et licence](#publication-données-privées-et-licence)
 
 ---
@@ -188,12 +187,6 @@ La suite `tests/calculator.test.ts` couvre l’ensemble des cas de recette du ca
 - Tester le fonctionnement sous le sous-chemin `/outils/calculateur-cout-revient-cosmetique/`.
 - Si une démo publique est publiée, ajouter son adresse au README et remplacer `URL_DEPOT_GITHUB_A_REMPLACER` dans la page WordPress.
 - Inclure la page au sitemap XML et vérifier son indexation dans Google Search Console.
-
----
-
-## Charte visuelle CosmeSolutions
-
-La référence en ligne `https://cosmesolutions.ai.studio/` n’étant pas accessible depuis l’environnement de build, les tokens visuels (`--cs-*` : couleurs, bordures, rayons et familles typographiques) sont centralisés dans `src/styles/theme.css` et portés sur `.cosmecout-root` afin de permettre un ajustement rapide et sans effet de bord sur WordPress.
 
 ---
 
